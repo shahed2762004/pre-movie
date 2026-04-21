@@ -1,0 +1,616 @@
+/* ================== GLOBAL ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1d091d, #0e061b);
+  color: #fff;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* ================== HEADER ================== */
+.header {
+  padding: 20px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  color: #a855f7;
+}
+
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+  font-family: "Quicksand";
+  font-weight: 500;
+  font-style: normal;
+  font-size: 27px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+
+.menu a:hover,
+.menu .active {
+  color: #6D459A;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon img {
+  width: 15px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.login {
+  color: #ccc;
+  text-decoration: none;
+}
+
+/* ================== BUTTONS ================== */
+.btn {
+  width: 250px;
+  height: 80px;
+  font-size: 25px;
+  cursor: pointer;
+  
+}
+
+.btn-outline {
+  border: 2px solid transparent;
+  border-radius: 7px;
+  background:
+    linear-gradient(#05000B, #0c001c) padding-box,
+    linear-gradient(180deg, #facc15, #a855f7) border-box;
+  color: white;
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  margin: 20px 50px 0px 80px ;
+}
+
+.btn-gradient {
+  border: 2px solid transparent;
+  border-radius: 7px;
+  background: 
+    linear-gradient(90deg, #facc15, #a855f7) padding-box,
+    linear-gradient(180deg, #facc15, #a855f7) border-box;
+  color: #fff;
+  ;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.details-page .btn-gradient1 {
+  width: 240px;
+  height: 72px;
+  border-radius: 6px;
+  background: 
+        linear-gradient(131.1deg, #FFD700 -175.86%, #3B007A 76.7%);
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 27px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFD700;
+
+}
+
+/* ================== HOME PAGE ================== */
+.home-page .hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.home-page .hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-page .left {
+  width: 90%;
+}
+
+.home-page p{
+  font-size: 25px;
+}
+
+.home-page h1 {
+  font-size: 40px;
+  line-height: 1.4;
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.home-page h1 span {
+  color: #facc15;
+}
+
+.home-page .subtitle {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.home-page .right img {
+  width: 400px;
+}
+
+/* ================== MOVIES PAGE ================== */
+.movies-page {
+  padding: 40px 5%;
+}
+
+.movies-page .section {
+  margin-bottom: 50px;
+}
+
+.movies-page .section h2 {
+  color: #facc15;
+  margin-bottom: 20px;
+}
+
+.movies-page .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.movies-page .icons img {
+  width: 18px;
+  margin-left: 15px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.movies-page .movies-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.movies-page .card {
+  width: 160px;
+}
+
+.movies-page .card img {
+  width: 100%;
+  height: 230px;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.movies-page .card img:hover {
+  transform: scale(1.05);
+}
+
+.movies-page .card-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* ================== DETAILS PAGE ================== */
+.details-page {
+  padding: 50px 5%;
+}
+
+.details-page .details-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.details-page .poster {
+  width: 321px;
+  height: 499px;
+  top: 203px;
+  left: 67px;
+  border-radius: 7px;
+}
+
+.details-page .info p {
+  margin: 10px 0;
+  font-size: 30px;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.details-page .info span {
+  color: #facc15;
+}
+
+.details-page .synopsis {
+  margin-top: 40px;
+  max-width: 800px;
+}
+
+.details-page .synopsis h2 {
+  color: #facc15;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 27px;
+  line-height: 121%;
+  letter-spacing: 0%;
+
+}
+
+/* ================== NEWS PAGE ================== */
+.news-page {
+  padding: 40px 2%;
+}
+
+.news-page .news-hero {
+  position: relative;
+  width: 100%;
+  height: 500px; 
+  overflow: hidden;
+}
+
+.news-page .hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.news-page .hero-content h2 {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 35px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.news-page .hero-content {
+  position: absolute;
+  right: 80px;
+  bottom: 80px;
+  max-width: 450px;
+
+
+}
+
+.news-page .hero-content span {
+  color: #facc15;
+  font-family: "Roboto Condensed", sans-serif;  
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+
+.play-btn {
+  position: absolute;
+  right: 80px;
+  top: 45%;
+  transform: translateY(-50%);
+
+  width: 80px;
+  height: 80px;
+  border: 3px solid white;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  cursor: pointer; 
+  padding: 0;
+}
+
+.play-btn img {
+  width: 80px;  
+  height: auto;
+}
+
+.news-list {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* الكرت */
+.news-card {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.news-img {
+  width: 220px;
+  border-radius: 10px;
+}
+
+.news-info {
+  max-width: 700px;
+}
+
+.news-info h3 {
+  color: #facc15;
+  margin-bottom: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.news-info .date {
+  color:  #6D459A;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.news-info .desc {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.likes {
+  color: #facc15;
+  font-size: 14px;
+}
+
+/* ================== COMMUNITY PAGE ================== */
+.community-page {
+  padding: 40px 5%;
+}
+
+.community-page .filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.community-page .filters button {
+  padding: 10px 20px;
+  border: 2px solid transparent;
+  border-radius: 7px;
+  background:
+    linear-gradient(#05000B, #0c001c) padding-box,
+    linear-gradient(180deg, #facc15, #a855f7) border-box;
+  color: white;
+}
+
+.community-page .filters .active {
+  background: 
+        linear-gradient(131.1deg, #FFD700 -175.86%, #3B007A 76.7%);
+}
+
+.community-page .topic {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #333;
+  margin-top: 20px;
+}
+
+.community-page .topics-header {
+  display: grid;
+  grid-template-columns: 4fr 1fr 1fr 1fr;
+  padding: 15px 20px;
+  color: #9ca3af;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.community-page .topic-row {
+  display: grid;
+  grid-template-columns: 4fr 1fr 1fr 1fr;
+  padding: 18px 20px;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s;
+}
+
+.community-page .topic-row:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.community-page .topic-info p {
+  margin: 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.community-page .topic-info h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.community-page .topic-row span {
+  text-align: center;
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.community-page .poll-box {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.03);
+}
+
+.community-page .poll-box h4 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.community-page .poll-option {
+  display: grid;
+  grid-template-columns: 120px 1fr 50px;
+  align-items: center;
+  margin-bottom: 10px;
+  color: #d1d5db;
+}
+
+.community-page .progress {
+  height: 8px;
+  background: #1f2937;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.community-page .progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #facc15, #a855f7);
+}
+
+.community-page .progress-fill.small {
+  background: linear-gradient(90deg, #a855f7, #facc15);
+}
+
+.community-page .comments {
+  margin-top: 25px;
+}
+
+.community-page .comment {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.community-page .comment img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.community-page .comment h5 {
+  margin: 0;
+  font-size: 14px;
+  color: white;
+}
+
+.community-page .comment h5 span {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-left: 8px;
+}
+
+.community-page .comment p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.community-page .create-topic {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.community-page .create-topic button {
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  background: 
+        linear-gradient(131.1deg, #FFD700 -175.86%, #3B007A 76.7%);
+  transition: 0.3s;
+}
+
+.community-page .create-topic button:hover {
+  opacity: 0.8;
+}
+
+/* ================== FOOTER ================== */
+.footer {
+  background: radial-gradient(circle at top, #1d091d, #0e061b);
+  padding: 60px 2% 30px;
+  color: #ccc;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-col li:hover {
+  color: white;
+}
+
+.footer-logo {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+.footer-logo img {
+  width: 120px;
+  opacity: 0.9;
+}
+
+.footer .copyright {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
